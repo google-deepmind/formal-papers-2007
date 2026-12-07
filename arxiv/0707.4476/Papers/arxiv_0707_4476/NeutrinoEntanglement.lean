@@ -2,8 +2,8 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Massimo Blasone, Fabio Dell'Anno, Silvio De
-   Siena, Fabrizio Illuminati, "Entanglement in neutrino oscillations", arXiv:0707.4476 (v1),
-   https://arxiv.org/abs/0707.4476v1, DOI: https://doi.org/10.1209/0295-5075/85/50002. Public
+   Siena, Fabrizio Illuminati, "Entanglement in neutrino oscillations", arXiv:0707.4476 (v5),
+   https://arxiv.org/abs/0707.4476v5, DOI: https://doi.org/10.1209/0295-5075/85/50002. Public
    domain dedication under CC Public Domain
    (https://creativecommons.org/licenses/publicdomain/), provided without warranties.
    Modifications: formalized in Lean 4; no endorsement by the original authors is implied. See
@@ -20,7 +20,7 @@ public import PaperLib.LinearAlgebra.TensorProduct.WStateRank
 This module formalizes the two-flavor Bell-like and three-flavor W-like mode-entangled neutrino
 states, their bipartite and average linear entropies, W-state tensor CP rank characterization,
 and linear-entropy CP violation imbalances from Blasone, Dell'Anno, De Siena, and Illuminati,
-*Entanglement in neutrino oscillations* (`arXiv:0707.4476v1`, Europhys. Lett. 85, 50002, 2009),
+*Entanglement in neutrino oscillations* (`arXiv:0707.4476v5`, Europhys. Lett. 85, 50002, 2009),
 under standard Lean axioms:
 
 * **Two-flavor Bell-like states**: `twoFlavorState`, explicit expansion, normalization, exact

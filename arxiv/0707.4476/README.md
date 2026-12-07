@@ -1,7 +1,9 @@
-# Entanglement in Neutrino Oscillations (`arXiv:0707.4476v1`)
+# Entanglement in Neutrino Oscillations (`arXiv:0707.4476v5`)
+
+> This formalization is of v5 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
 
 Lean 4 formalization of Massimo Blasone, Fabio Dell'Anno, Silvio De Siena, and Fabrizio Illuminati,
-*Entanglement in neutrino oscillations* (`arXiv:0707.4476v1`, Europhys. Lett. 85, 50002, 2009),
+*Entanglement in neutrino oscillations* (`arXiv:0707.4476v5`, Europhys. Lett. 85, 50002, 2009),
 proved completely under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`), with
 two minor source-expression discrepancies disproved and sharply repaired in
 [Formalization Notes](#formalization-notes) and [`Errata.lean`](Papers/arxiv_0707_4476/Errata.lean).
@@ -11,7 +13,7 @@ two minor source-expression discrepancies disproved and sharply repaired in
 - **Title**: *Entanglement in neutrino oscillations*
 - **Author(s)**: Massimo Blasone, Fabio Dell'Anno, Silvio De Siena, Fabrizio Illuminati
 - **Copyright**: Dedicated to the public domain under Creative Commons Public Domain Dedication and Certification.
-- **Source**: https://arxiv.org/abs/0707.4476 (`arXiv:0707.4476v1`); DOI: https://doi.org/10.1209/0295-5075/85/50002; Europhys. Lett. 85, 50002 (2009)
+- **Source**: https://arxiv.org/abs/0707.4476 (`arXiv:0707.4476v5`); DOI: https://doi.org/10.1209/0295-5075/85/50002; Europhys. Lett. 85, 50002 (2009)
 - **Source Paper License**: Creative Commons Public Domain Dedication and Certification (https://creativecommons.org/licenses/publicdomain/)
 - **Disclaimer of Warranties**: Provided as-is without warranties of any kind (see https://creativecommons.org/licenses/publicdomain/).
 - **Modifications / Adaptation Notice**: These Lean 4 modules and companion `README.md` are an AI-generated mathematical formalization adapted from the source preprint. No endorsement by or affiliation with the original authors or copyright holders is implied.
@@ -67,7 +69,7 @@ two minor source-expression discrepancies disproved and sharply repaired in
 
 All statements below refer to the compiled source `EntangOscillations.tex`
 of Massimo Blasone, Fabio Dell'Anno, Silvio De Siena, and Fabrizio Illuminati, *Entanglement in
-neutrino oscillations* (`arXiv:0707.4476v1`, Europhys. Lett. 85, 50002, 2009), formalized under
+neutrino oscillations* (`arXiv:0707.4476v5`, Europhys. Lett. 85, 50002, 2009), formalized under
 standard Lean axioms in [`Errata.lean`](Papers/arxiv_0707_4476/Errata.lean).
 
 ### 1. Scaled Dimensionless Time Definition (`EntangOscillations.tex:415-416, 424, 470`)

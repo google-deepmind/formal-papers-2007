@@ -3,7 +3,7 @@ module
 /- Source paper attribution (adapted work):
 Title: Generating functions for borders
 Author: Jan Snellman
-Source: arXiv:0710.5415 (v3), https://arxiv.org/abs/0710.5415
+Source: arXiv:0710.5415 (v2), https://arxiv.org/abs/0710.5415
 Journal / DOI: Journal of Difference Equations and Applications 32(8) (2026),
 https://doi.org/10.1080/10236198.2026.2677520
 Copyright: Copyright (c) 2007-2026 Jan Snellman
@@ -22,7 +22,7 @@ public import Mathlib.Data.Fin.VecNotation
 # Borders and Border Index of Order Ideals
 
 This module formalizes Section 2 ("Definition and elementary properties of borders") of Jan
-Snellman, *Generating functions for borders* (`arXiv:0710.5415v3`, `borderv3.tex`). We
+Snellman, *Generating functions for borders* (`arXiv:0710.5415v2`, `borderv3.tex`). We
 specialize variable-restricted exponent sets, degree slices, degree sublevels, order ideals
 `LowerSet (Fin n →₀ ℕ)`, iterated borders, Kehrein--Kreuzer characterizations, and the border
 index to the `n`-variable monomial monoid `T([n]) ≅ (Fin n →₀ ℕ)`, establish the finite-variable
@@ -76,7 +76,7 @@ five-element two-variable order ideal `{1, x_1, x_1^2, x_2, x_2^2}`.
 
 ## Source correspondence
 
-* `borderv3.tex` (`arXiv:0710.5415v3`, Section 2):
+* `borderv3.tex` (`arXiv:0710.5415v2`, Section 2):
   * Definition 1: `Papers.arxiv_0710_5415.termSet`,
     `Papers.arxiv_0710_5415.termSet_def`, `Papers.arxiv_0710_5415.mem_termSet_iff`,
     `Papers.arxiv_0710_5415.termSlice`, `Papers.arxiv_0710_5415.termSlice_def`,

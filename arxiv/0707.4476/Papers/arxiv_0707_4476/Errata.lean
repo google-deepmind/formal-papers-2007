@@ -2,8 +2,8 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Massimo Blasone, Fabio Dell'Anno, Silvio De
-   Siena, Fabrizio Illuminati, "Entanglement in neutrino oscillations", arXiv:0707.4476 (v1),
-   https://arxiv.org/abs/0707.4476v1, DOI: https://doi.org/10.1209/0295-5075/85/50002. Public
+   Siena, Fabrizio Illuminati, "Entanglement in neutrino oscillations", arXiv:0707.4476 (v5),
+   https://arxiv.org/abs/0707.4476v5, DOI: https://doi.org/10.1209/0295-5075/85/50002. Public
    domain dedication under CC Public Domain
    (https://creativecommons.org/licenses/publicdomain/), provided without warranties.
    Modifications: formalized in Lean 4; no endorsement by the original authors is implied. See
@@ -17,7 +17,7 @@ public import Papers.arxiv_0707_4476.SingleModeStates
 # Formalization Notes: Scaled Dimensionless Time and Two-Flavor Entanglement Extrema
 
 This module formalizes two mathematical discrepancies in Blasone, Dell'Anno, De Siena, and
-Illuminati, *Entanglement in neutrino oscillations* (`arXiv:0707.4476v1`, Europhys. Lett. 85,
+Illuminati, *Entanglement in neutrino oscillations* (`arXiv:0707.4476v5`, Europhys. Lett. 85,
 50002, 2009), together with their sharp repairs, under standard Lean axioms.
 
 ## Source correspondence and formalization notes

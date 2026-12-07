@@ -1,11 +1,13 @@
 # Formalization of `arXiv:0710.5415`
 
+> This formalization is of v2 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of **Generating functions for borders** by Jan Snellman.
 
 ## Formalization Notes
 
 The notes below record six typographical and indexing discrepancies identified in the compiled LaTeX
-source `borderv3.tex` (`arXiv:0710.5415v3`),
+source `borderv3.tex` (`arXiv:0710.5415v2`),
 together with their formal counterexamples on the paper's canonical monomial and power-series
 carriers and the corresponding amended statements proved in `Papers/arxiv_0710_5415/`.
 
@@ -13,7 +15,7 @@ carriers and the corresponding amended statements proved in `Papers/arxiv_0710_5
 
 ### 1. Omitted `\partial` in the Border-Divisibility Characterization (Section 2, Lemma 3(c))
 
-- **Source location**: `borderv3.tex` (`arXiv:0710.5415v3`), Section 2, Lemma 3(c), citing Kehrein
+- **Source location**: `borderv3.tex` (`arXiv:0710.5415v2`), Section 2, Lemma 3(c), citing Kehrein
   and Kreuzer, *Characterizations of border bases*, J. Pure Appl. Algebra 196 (2005), Proposition
   4.2.
 - **Note**: Lemma 3(c) is printed as *"A term $t \in T([n])$ is divisible by a term in
@@ -36,7 +38,7 @@ carriers and the corresponding amended statements proved in `Papers/arxiv_0710_5
 
 ### 2. Redundant Bound $c \le a + 2$ in the $2 \times 2$ Grid Summary (Subsection 3.1, Remark 10)
 
-- **Source location**: `borderv3.tex` (`arXiv:0710.5415v3`), Subsection 3.1, Remark 10 (also
+- **Source location**: `borderv3.tex` (`arXiv:0710.5415v2`), Subsection 3.1, Remark 10 (also
   invoked at Lemma 21).
 - **Note**: Summarizing the $2 \times 2$ index square $\binom{b \;\; c}{a \;\; a+1}$ from the
   inductive step of Lemma 9, Remark 10 states: *"We know that
@@ -58,7 +60,7 @@ carriers and the corresponding amended statements proved in `Papers/arxiv_0710_5
 
 ### 3. Coefficient Sum in Eq. (7) and Third-Sum Indices in Eq. (8) (Subsection 3.1, Theorem 11)
 
-- **Source location**: `borderv3.tex` (`arXiv:0710.5415v3`), Subsection 3.1, Theorem 11, Eq. (7)
+- **Source location**: `borderv3.tex` (`arXiv:0710.5415v2`), Subsection 3.1, Theorem 11, Eq. (7)
   and Eq. (8).
 - **Note**:
   1. In Eq. (7), $P_2(y_1, y_2; 1, 1; b)$ is printed as
@@ -96,7 +98,7 @@ carriers and the corresponding amended statements proved in `Papers/arxiv_0710_5
 
 ### 4. Reversed Set Difference $I = \mathcal{O} \setminus T([n])$ in Theorem 14(i) (Subsection 3.2)
 
-- **Source location**: `borderv3.tex` (`arXiv:0710.5415v3`), Subsection 3.2, Theorem 14(i).
+- **Source location**: `borderv3.tex` (`arXiv:0710.5415v2`), Subsection 3.2, Theorem 14(i).
 - **Note**: Theorem 14(i) defines the complement of $\mathcal{O} \subset T([n])$ as
   $I = \mathcal{O} \setminus T([n])$ rather than $I = T([n]) \setminus \mathcal{O}$ (compare the
   proof of Lemma 21, which writes $I = T([n]) \setminus \mathcal{O}$). Since $\mathcal{O} \subseteq
@@ -119,7 +121,7 @@ carriers and the corresponding amended statements proved in `Papers/arxiv_0710_5
 
 ### 5. Omitted Interior Singletons in the Theorem 11 Decomposition of Example 19 (Subsection 3.2)
 
-- **Source location**: `borderv3.tex` (`arXiv:0710.5415v3`), Subsection 3.2, Example 19.
+- **Source location**: `borderv3.tex` (`arXiv:0710.5415v2`), Subsection 3.2, Example 19.
 - **Note**: Illustrating Theorem 11 on $\mathcal{O} = \{1, x_1, x_1^2, x_2, x_2^2\}$, Example 19
   displays
   $I = x_2^3 T(\{2\}) \cup x_1 x_2^3 T(\{2\}) \cup x_1^2 x_2^3 T(\{2\}) \cup x_1^3 x_2^3 T(\{1, 2\})
@@ -145,7 +147,7 @@ carriers and the corresponding amended statements proved in `Papers/arxiv_0710_5
 
 ### 6. Omitted $\boldsymbol{y}^{\boldsymbol{u}}$ Shift and $\overline{\partial B}$ vs. Expanded Bounding Box in Theorem 23 (Subsection 3.2, Eq. (19))
 
-- **Source location**: `borderv3.tex` (`arXiv:0710.5415v3`), Subsection 3.2, Theorem 23, Eq. (19).
+- **Source location**: `borderv3.tex` (`arXiv:0710.5415v2`), Subsection 3.2, Theorem 23, Eq. (19).
 - **Note**: Theorem 23 sets $f(\boldsymbol{u}) = \mathrm{free}_{\overline{\partial
   B}}(\boldsymbol{u})$ for $\boldsymbol{u} \in \overline{\partial B}$ and writes
   $\mathrm{Ind}_{\mathcal{O}}(y_1, \dots, y_n) = \sum_{\boldsymbol{u} \in \overline{\partial B}}
@@ -202,7 +204,7 @@ carriers and the corresponding amended statements proved in `Papers/arxiv_0710_5
 
 ## Scope
 
-This formalization covers all definitions, lemmas, theorems, remarks, equations, and worked examples in Sections 2 and 3 of `borderv3.tex` (`arXiv:0710.5415v3`):
+This formalization covers all definitions, lemmas, theorems, remarks, equations, and worked examples in Sections 2 and 3 of `borderv3.tex` (`arXiv:0710.5415v2`):
 
 1. **Borders and border indices of order ideals** (Section 2): power-product monoids `T([n]) ≅ (Fin n →₀ ℕ)` and variable-restricted slices `T(S)`, `T(S)_a`, `T(S)_{< a}`; order ideals `LowerSet (Fin n →₀ ℕ)`, borders `∂O`, closed borders, and higher borders `∂^k O`; Kehrein–Kreuzer degree-slice difference, disjoint-union, and border-divisibility characterizations; the border index `O.borderIndex`, minimal-degree factorization, subadditivity, finite-variable `Finset.inf'` step recursion, and the complete `8 × 8` border-index table for `O = {1, x_1, x_1^2, x_2, x_2^2}`.
 2. **Affine-weight power series and formal binomial derivative** (Subsection 3.1, Eq. (7); Subsection 3.2, Definition 12, Theorem 13, Eq. (12)): affine-weight formal power series `affineSeries` (`P_n(x; a; b)`), subset restrictions `affineSubseries`, polynomial numerator after clearing `∏_{i=1}^n (1 - x_i)^2` (`affineNumeratorPoly`, `affineSubseriesNumeratorPoly`), rational closed forms, formal binomial partial-derivative identity `(∂/∂t)(t^b ∏ (1 - t^{a_i} x_i)^{-1})|_{t=1}` via `evalAuxZero`, and explicit low-dimensional formulas for `n = 0, 1, 2`.

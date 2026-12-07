@@ -23,7 +23,7 @@ sources:
     url: "https://arxiv.org/abs/0710.5415"
     source_category: "arxiv"
     arxiv: "0710.5415"
-    arxiv_version: "v3"
+    arxiv_version: "v2"
     submitted_date: "2025-03-02"
     updated_date: "2026-08-13"
     doi: "10.1080/10236198.2026.2677520"

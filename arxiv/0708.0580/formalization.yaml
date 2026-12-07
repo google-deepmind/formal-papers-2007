@@ -23,6 +23,7 @@ sources:
     url: "https://arxiv.org/abs/0708.0580"
     source_category: "arxiv"
     arxiv: "0708.0580"
+    arxiv_version: "v3"
     language: "en"
     note: "arXiv open-access under CC-BY-3.0 (http://creativecommons.org/licenses/by/3.0/)."
 

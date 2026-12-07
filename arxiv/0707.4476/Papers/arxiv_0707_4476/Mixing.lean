@@ -2,8 +2,8 @@ module
 
 /- Source paper attribution (adapted work):
    Adapted (AI-generated Lean 4 formalization) from: Massimo Blasone, Fabio Dell'Anno, Silvio De
-   Siena, Fabrizio Illuminati, "Entanglement in neutrino oscillations", arXiv:0707.4476 (v1),
-   https://arxiv.org/abs/0707.4476v1, DOI: https://doi.org/10.1209/0295-5075/85/50002. Public
+   Siena, Fabrizio Illuminati, "Entanglement in neutrino oscillations", arXiv:0707.4476 (v5),
+   https://arxiv.org/abs/0707.4476v5, DOI: https://doi.org/10.1209/0295-5075/85/50002. Public
    domain dedication under CC Public Domain
    (https://creativecommons.org/licenses/publicdomain/), provided without warranties.
    Modifications: formalized in Lean 4; no endorsement by the original authors is implied. See
@@ -21,7 +21,7 @@ import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 This module formalizes the flavor mixing matrices and unitary evolution operators from Section 2
 of Blasone, Dell'Anno, De Siena, and Illuminati, *Entanglement in neutrino oscillations*
-(`arXiv:0707.4476v1`), under standard Lean axioms:
+(`arXiv:0707.4476v5`), under standard Lean axioms:
 
 * The 3-flavor Pontecorvo–Maki–Nakagawa–Sakata (PMNS) mixing matrix `pmnsMatrix` (Eq. 1), its
   factorization into elementary rotations `rot23`, `phaseRot13`, and `rot12`, membership in
