@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "toc-v003a011"
+  description: "Lean 4 formalization of \"The Randomized Communication Complexity of Set Disjointness\" (toc-v003a011)."
+  authors:
+    - "Formal Papers Contributors"
+  license: "Apache-2.0"
+
+sources:
+  - title: "The Randomized Communication Complexity of Set Disjointness"
+    authors:
+      - "Johan Håstad"
+      - "Avi Wigderson"
+    id: "toc-v003a011"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-ND-2.0"
+    license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
+    author_endorsement: "not-contacted"
+    year: 2007
+    url: "https://theoryofcomputing.org/articles/v003a011/"
+    source_category: "journals"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.toc_v003a011.thm_1_1_full_upper"
+      file: "Papers/toc_v003a011/IntroBounds.lean"
+      sorry_count: 0
+    - declaration: "Papers.toc_v003a011.thm_1_1_full_lower"
+      file: "Papers/toc_v003a011/IntroBounds.lean"
+      sorry_count: 0
+    - declaration: "Papers.toc_v003a011.thm_1_1_k_upper"
+      file: "Papers/toc_v003a011/IntroBounds.lean"
+      sorry_count: 0
+    - declaration: "Papers.toc_v003a011.thm_1_1_k_lower"
+      file: "Papers/toc_v003a011/IntroBounds.lean"
+      sorry_count: 0
+    - declaration: "Papers.toc_v003a011.thm_1_2_reduction"
+      file: "Papers/toc_v003a011/IntroBounds.lean"
+      sorry_count: 0
+    - declaration: "Papers.toc_v003a011.thm_1_3"
+      file: "Papers/toc_v003a011/DownwardReduction.lean"
+      sorry_count: 0
+    - declaration: "Papers.toc_v003a011.thm_1_4"
+      file: "Papers/toc_v003a011/NewmanAndPrivate.lean"
+      sorry_count: 0
+    - declaration: "Papers.toc_v003a011.thm_1_5"
+      file: "Papers/toc_v003a011/LasVegasNotDisjoint.lean"
+      sorry_count: 0
+    - declaration: "Papers.toc_v003a011.thm_3_1"
+      file: "Papers/toc_v003a011/Simultaneous.lean"
+      sorry_count: 0
+    - declaration: "Papers.toc_v003a011.lemma_5_1"
+      file: "Papers/toc_v003a011/LasVegas.lean"
+      sorry_count: 0
+    - declaration: "Papers.toc_v003a011.thm_6_1"
+      file: "Papers/toc_v003a011/YaoPrivateLB.lean"
+      sorry_count: 0
+
+review:
+  status: "agent-reviewed"
